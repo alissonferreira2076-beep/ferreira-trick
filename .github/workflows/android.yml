@@ -12,10 +12,10 @@ jobs:
 
     steps:
       - name: Baixar projeto
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configurar Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: '17'
@@ -29,8 +29,7 @@ jobs:
           gradle-version: '8.11.1'
 
       - name: Extrair projeto
-        run: |
-          unzip Ferreira_Trick_Projeto_Com_Compilacao_Nuvem.zip
+        run: unzip Ferreira_Trick_Projeto_Com_Compilacao_Nuvem.zip
 
       - name: Compilar APK
         run: |
